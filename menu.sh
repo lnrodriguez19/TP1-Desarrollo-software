@@ -35,7 +35,7 @@ until (( opcion == 6 )); do
       2)
         if [[ -d "$HOME/EPNro1" ]]; then
            if ! [[ -f "$HOME/EPNro1/consolidar.sh" ]]; then
-              cp "$HOME/consolidar.sh" "$HOME/EPNro1"
+              cp "$HOME/TP1_DESARROLLO_SOFTWARE/consolidar.sh" "$HOME/EPNro1"
            fi
            if ! [[ -f "$HOME/EPNro1/salida/$FILENAME.txt" ]]; then
               touch "$HOME/EPNro1/salida/$FILENAME.txt"
